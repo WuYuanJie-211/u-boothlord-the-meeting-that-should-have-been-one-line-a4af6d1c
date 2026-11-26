@@ -13,7 +13,7 @@ One line that could have replaced an entire pointless meeting, for [The Meeting 
 ## Run
 
 ```sh
-bun main.ts
+node main.ts
 ```
 
 `main.ts` validates the line (non-blank, exactly one line, at most 120 characters counted as Unicode code points, valid UTF-8 round-trip) and writes it to `/output/entry.txt`, forcing mode 0644 and reading it back to confirm the content, mode bits, and byte length all match. Any failure exits non-zero.
